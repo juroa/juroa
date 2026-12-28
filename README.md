@@ -8,7 +8,7 @@ Looking forward to getting back to my indie games & engines!
 
 ### Tech Stack
 
-![Skills](https://skillicons.dev/icons?i=cpp,rust,py,ts,cmake)
+cpp    rust    py    ts    cmake
 
 
 
