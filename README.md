@@ -1,8 +1,8 @@
-### Hi there! 👋 I'm Juro (a professional beginner) <3
+### Hi there! I'm Juro (a professional beginner) <3
 
-🧠 Currently preparing for ICPC and the Putnam
+Currently preparing for ICPC and the Putnam
 
-🎮 Looking forward to getting back to my indie games & engines!
+Looking forward to getting back to my indie games & engines!
 
 ---
 
