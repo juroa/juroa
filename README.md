@@ -8,7 +8,7 @@ Looking forward to getting back to my indie games & engines!
 
 ### Tech Stack
 
-cpp    rust    py    ts    cmake
+C++    Rust    Python    TypeScript   Cmake
 
 
 
